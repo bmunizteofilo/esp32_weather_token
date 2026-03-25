@@ -1,0 +1,5 @@
+dependencies:
+  lvgl/lvgl:
+    version: "==9.5.0"
+  espressif/mdns:
+    version: "^1.10.1"
